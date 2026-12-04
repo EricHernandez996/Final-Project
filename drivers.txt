@@ -1,0 +1,23 @@
+
+Kimi Antonelli|Mercedes|427
+Max Verstappen|Red Bull Racing|316
+George Russell|Mercedes|282
+Lewis Hamilton|Ferrari|275
+Lando Norris|McLaren|274
+Charles Leclerc|Ferrari|256
+Oscar Piastri|McLaren|182
+Isack Hadjar|Red Bull Racing|126
+Liam Lawson|Racing Bulls|91
+Pierre Gasly|Alpine|52
+Arvid Lindblad|Racing Bulls|38
+Franco Colapinto|Alpine|35
+Oliver Bearman|Haas|23
+Gabriel Bortoleto|Audi|15
+Nico Hulkenberg|Audi|14
+Carlos Sainz|Williams|11
+Esteban Ocon|Haas|7
+Fernando Alonso|Aston Martin|7
+Alexander Albon|Williams|5
+Lance Stroll|Aston Martin|0
+Valtteri Bottas|Cadillac|0
+Sergio Perez|Cadillac|0

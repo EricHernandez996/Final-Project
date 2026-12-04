@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 PADDOCK | Formula 1 Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">F1 <span>PADDOCK</span></div>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#standings">STANDINGS</a>
+            <a href="#races">RACES</a>
+            <a href="#prediction">PREDICTIONS</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">THE WORLD OF FORMULA 1</p>
+                <h1>BEYOND THE<br><span>CHECKERED FLAG.</span></h1>
+                <p>
+                    Your destination for driver standings, race information,
+                    and Formula 1 predictions.
+                </p>
+                <a href="#standings" class="hero-button">EXPLORE THE GRID</a>
+            </div>
+        </section>
+
+        <section class="section" id="standings">
+            <div class="section-heading">
+                <p class="eyebrow">2026 SEASON</p>
+                <h2>DRIVER <span>STANDINGS</span></h2>
+                <p>Explore the drivers competing for the championship.</p>
+            </div>
+
+            <div class="standings-tools">
+                <input
+                    type="text"
+                    id="driver-search"
+                    placeholder="Search drivers or teams..."
+                >
+                <p id="driver-count">Loading drivers...</p>
+            </div>
+
+            <p id="driver-error"></p>
+
+            <div class="driver-grid" id="driver-list">
+                <p>Loading driver standings...</p>
+            </div>
+        </section>
+
+        <section class="section race-section" id="races">
+            <div class="section-heading">
+                <p class="eyebrow">THE WORLD TOUR</p>
+                <h2>GRAND <span>PRIX</span></h2>
+                <p>Explore iconic Formula 1 circuits around the world.</p>
+            </div>
+
+            <div class="race-grid" id="race-list"></div>
+        </section>
+
+        <section class="section prediction-section" id="prediction">
+            <div class="section-heading">
+                <p class="eyebrow">MAKE YOUR CALL</p>
+                <h2>RACE <span>PREDICTION</span></h2>
+                <p>Who do you think will take the next victory?</p>
+            </div>
+
+            <div class="prediction-card">
+                <label for="driver-choice">SELECT YOUR DRIVER</label>
+
+                <select id="driver-choice">
+                    <option value="">Loading drivers...</option>
+                </select>
+
+                <button id="prediction-button">
+                    SUBMIT PREDICTION
+                </button>
+
+                <p id="prediction-result">
+                    Your prediction will appear here.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo">F1 <span>PADDOCK</span></div>
+        <p>BUILT FOR THE LOVE OF FORMULA 1.</p>
+        <p class="footer-small">2026 F1 PADDOCK PROJECT</p>
+    </footer>
+
+</body>
+</html>
